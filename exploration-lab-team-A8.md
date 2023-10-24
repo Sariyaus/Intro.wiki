@@ -26,3 +26,6 @@ It should not use any chemical.
 ||The machine should not use any chemical for cleaning|
 ||The machine should use wiper for cleaning|
 # FUNCTION TREE
+![image](https://github.com/Sariyaus/Intro/assets/146185703/93d232e5-e78f-4e9a-8fad-d3dced3a7cd2)
+
+
