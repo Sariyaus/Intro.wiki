@@ -16,7 +16,7 @@ The machine should be portable.
 It should have indications.
 The size of the machine should be 2 cubic feet.
 The machine should clean the panel using wipers only.
-It should not use any chemical.
+It should not use any chemical.The should under RS 3000.
 # FUNCTIONS FROM USER AND DESIGNER PERSPECTIVE
 |USER PERSPECTIVE|DESIGNER PERSPECTIVE|
 |----------------|--------------------|
