@@ -75,4 +75,10 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 <img src="https://github.com/Sariyaus/Intro/assets/146185703/6e41fdf9-8765-49e7-b56f-f2159b413348" height="400" width="300">
 
 
-
+# Selection of means for each concepts
+|SL.NO|SUB-FUNCTION|CONCEPT-1|CONCEPT-2|CONCEPT-3|
+|-----|------------|---------|---------|---------|
+|1.|Moving|Along the height|Horizontally|Horizontally|
+|2.|Cleaning|Wiper based|Brush based|Brush based| 
+|3.|Indications|Buzzer|LED|LED|
+ 
