@@ -81,4 +81,5 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |1.|Moving|Along the height|Horizontally|Horizontally|
 |2.|Cleaning|Wiper based|Brush based|Brush based| 
 |3.|Indications|Buzzer|LED|LED|
+
  
