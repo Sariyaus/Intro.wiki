@@ -3,8 +3,8 @@
 |-----|---------|-------|---------|---------|-----------|
 |1.|What is your budget?|₹3000|||Yes|
 |2.|What should be the size of the machine?|2ft*2ft*2ft|||Yes|
-|3.|After how much period of time do you want to clean the panel?|After 1 months||Yes|
-|4.|Do you want to get indication after cleaning |Yes a beep sound||Yes|
+|3.|After how much period of time do you want to clean the panel?|Once in a month||Yes|
+|4.|Do you want to get indication after cleaning? |Yes a beep sound||Yes|
 |5.|Do you want to use with chemical or without chemical?|Without chemical||Yes|
 |6.|Are there any Weather conditions in your area that affects cleaning process?|No|Yes|
 |7.|Do you want it to be portable?|Yes||Yes|
@@ -22,7 +22,7 @@ It should not use any chemical.The should under RS 3000.
 |SL.NO|OBSERVATIONS FROM SURVEY|REQUIREMENTS|
 |-----|------------------------|------------|
 |1.|Solar Panel Cleaning|Automatic machine|
-|2.|Maximum Bugdet|RS 3000|
+|2.|Maximum Budget|RS 3000|
 |3.|Cleaning Process|Dry cleaning|
 |4.|Size of the machine|2ft-2ft-2ft|
 |5.|Weight of the machine|minimum 6kg|
@@ -31,6 +31,7 @@ It should not use any chemical.The should under RS 3000.
 |-----|----------|
 |1.|Dry cleaning |
 |2.|user friendly|
+|3.|Should use wiper for cleaning|
 ### DEFINITION 1.2
 To design automatic solar panel cleaning machine which should be user friendly.And which should use dry cleaning to clean the panel.
 # IDENTIFYING CONSTRAINTS
@@ -42,7 +43,10 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 # IDENTIFYING FUNCTIONS
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1.| 
+|1.|Cleaning once in a month|
+|2.|Should be portable |
+|3.|It should give indications before and after cleaning|
+|4.|It should not use any chemical for cleaning|
 # FUNCTIONS FROM USER AND DESIGNER PERSPECTIVE
 |USER PERSPECTIVE|DESIGNER PERSPECTIVE|
 |----------------|--------------------|
