@@ -81,5 +81,20 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |1.|Moving|Along the height|Horizontally|Horizontally|
 |2.|Cleaning|Wiper based|Brush based|Brush based| 
 |3.|Indications|Buzzer|LED|LED|
+# PRIORITIZED OBJECTIVES
+|OBJECTIVES|WEIGHTAGE|
+|----------|---------|
+|Safety|5|
+|Ease of use|9|
+|Portability|2|
+|Use of standard parts|7|
+|Cost|6|
+# PUGH CHART
+|DESIGN OBJECTIVES|WEIGHTS|DESIGN-1|DESIGN-2|DESIGN-3|
+|-----------------|-------|--------|--------|--------|
+|Safety
+|Ease of use
+|Portability
+|Use of standard parts
+|Cost
 
- 
