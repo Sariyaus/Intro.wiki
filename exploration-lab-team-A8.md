@@ -92,9 +92,13 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 # PUGH CHART
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN-1|DESIGN-2|DESIGN-3|
 |-----------------|-------|--------|--------|--------|
-|Safety
-|Ease of use
-|Portability
-|Use of standard parts
-|Cost
-
+|Safety|5|+|Datum|+|
+|Ease of use|9|+|Datum|+|
+|Portability|2|0|Datum|-|
+|Use of standard parts|7|+|Datum|+|
+|Cost|6|+|Datum|+|
+|Score(+)||27|--|27|
+|Score(-)||0|--|-2|
+|Total||27|--|25|
+# JUSTIFICATIONS OF
+|DESIGN.NO|
