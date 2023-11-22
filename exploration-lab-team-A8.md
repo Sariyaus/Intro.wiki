@@ -105,7 +105,7 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 # JUSTIFICATION OF SOURCES GIVEN
 |DESIGN NO. |OBJECTIVES|SCORE ALLOTED|JUSTIFY THE SCORE| 
 |-|---------|----------------|----------------------|
-1 |Safety|5|---|
+1 |Safety|5|Safety is concerned only while installation as it is a outdoor and fixed machine|
 || Ease of Use|9|---|
  |  |Portability|0|---|
  | |Use of standard parts|7|---|
@@ -116,7 +116,7 @@ To design automatic solar panel cleaning machine which should be user friendly.A
  | |Use of standard parts|---|-----|
  | |Cost|---|-----|
 3|Safety|5|Safety is concerned only while installation as it is a outdoor and fixed machine|
- | |Ease of Use|8|It uses the same means of input command |
- | |Portability|-3|It is a fixed machine which makes to and fro wiper movement|
- | |Use of standard parts|8|Model is made up of standard equipments|
- | |Cost|7|All items used are affordable||
+ | |Ease of Use|9|It uses the same means of input command |
+ | |Portability|-2|It is a fixed machine which makes to and fro wiper movement|
+ | |Use of standard parts|7|Model is made up of standard equipments|
+ | |Cost|6|All items used are affordable||
