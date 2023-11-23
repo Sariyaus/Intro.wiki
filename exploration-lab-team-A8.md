@@ -3,7 +3,7 @@
 |-----|---------|-------|---------|---------|-----------|
 |1.|What is your budget?|₹3000|||Yes|
 |2.|What should be the size of the machine?|2ft*2ft*2ft|||Yes|
-|3.|After how much period of time do you want to clean the panel?|Once in a month||Yes|
+|3.|After how much period of time do you want to clean the panel?|User will decide||Yes|
 |4.|Do you want to get indication after cleaning? |Yes a beep sound||Yes|
 |5.|Do you want to use with chemical or without chemical?|Without chemical||Yes|
 |6.|Are there any Weather conditions in your area that affects cleaning process?|No|Yes|
@@ -43,7 +43,7 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 # IDENTIFYING FUNCTIONS
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1.|Cleaning once in a month|
+|1.|User will decide when it should be cleaned|
 |2.|Should be portable |
 |3.|It should give indications before and after cleaning|
 |4.|It should not use any chemical for cleaning|
@@ -86,7 +86,7 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |----------|---------|
 |Safety|5|
 |Ease of use|9|
-|Portability|2|
+|Portability|5|
 |Use of standard parts|7|
 |Cost|6|
 # PUGH CHART
@@ -94,12 +94,12 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |-----------------|-------|--------|--------|--------|
 |Safety|5|+|Datum|+|
 |Ease of use|9|+|Datum|+|
-|Portability|2|0|Datum|-|
+|Portability|5|+|Datum|-|
 |Use of standard parts|7|+|Datum|+|
-|Cost|6|+|Datum|+|
-|Score(+)||27|--|27|
-|Score(-)||0|--|-2|
-|Total||27|--|25|
+|Cost|5|+|Datum|+|
+|Score(+)||31|--|31|
+|Score(-)||0|--|-5|
+|Total||31|--|26|
 
 
 # JUSTIFICATION OF SOURCES GIVEN
@@ -109,7 +109,7 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 || Ease of Use|9|---|
  |  |Portability|0|---|
  | |Use of standard parts|7|---|
- |  |Cost|6|---|
+ |  |Cost|5|---|
 2|Safety|---|-----|
  ||Ease of Use|---|-----|
  | |Portability|---|-----|
@@ -117,6 +117,6 @@ To design automatic solar panel cleaning machine which should be user friendly.A
  | |Cost|---|-----|
 3|Safety|5|Safety is concerned only while installation as it is a outdoor and fixed machine|
  | |Ease of Use|9|It uses the same means of input command |
- | |Portability|-2|It is a fixed machine which makes to and fro wiper movement|
+ | |Portability|-5|It is a fixed machine which makes to and fro wiper movement|
  | |Use of standard parts|7|Model is made up of standard equipments|
- | |Cost|6|All items used are affordable||
+ | |Cost|5|All items used are affordable||
