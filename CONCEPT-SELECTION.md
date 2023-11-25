@@ -24,7 +24,7 @@
 |-|---------|----------------|----------------------|
 1 |Safety|5|Safety is concerned only while installation as it is a outdoor and fixed machine|
 || Ease of Use|9|---|
- |  |Portability|0|---|
+ |  |Portability|5|---|
  | |Use of standard parts|7|---|
  |  |Cost|5|---|
 2|Safety|---|-----|
