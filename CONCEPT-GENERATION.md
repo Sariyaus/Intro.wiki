@@ -16,14 +16,26 @@
 |3.|Cleaning|<img src="https://github.com/Sariyaus/Intro/assets/146185703/52b84132-9693-4a6d-bb7c-2cc35df2c359" height="100" width="100">|<img src="https://github.com/Sariyaus/Intro/assets/146185703/d3514500-38c5-498a-89e9-8e4093d47694" height="100" width="100">|
 # CONCEPT GENERATION
 ## Concept 1:
+### NAME:SARIYA USTAD
+### DIV:A
+### ROLL NO:111
+### SRN:02FE23BCH013
 <img src="https://github.com/Sariyaus/Intro/assets/146185703/0ac3bc38-6689-457f-ad7a-0f912337eed0" height="400" width="300">
 
 
 ## Concept 2:
+### NAME:MOHAMMAD TOUSIF
+### DIV:A
+### ROLL NO:108
+### SRN:02FE23BCH020
 <img src="https://github.com/Sariyaus/Intro/assets/146185703/5c30f659-9f54-4061-970b-3174fb7781ea" height="400" width="300">
 
 
 ## Concept 3:
+### NAME:ABDUL LAHORI
+### DIV:A
+### ROLL NO:138
+### SRN:02FE23BCV0332
 <img src="https://github.com/Sariyaus/Intro/assets/146185703/6e41fdf9-8765-49e7-b56f-f2159b413348" height="400" width="300">
 
 
