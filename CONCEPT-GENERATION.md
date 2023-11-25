@@ -1,10 +1,4 @@
-# IDENTIFYING FUNCTIONS
-|SL.NO|FUNCTIONS|
-|-----|---------|
-|1.|User will decide when it should be cleaned|
-|2.|Should be portable |
-|3.|It should give indications before and after cleaning|
-|4.|It should not use any chemical for cleaning|
+
 # FUNCTIONS FROM USER AND DESIGNER PERSPECTIVE
 |USER PERSPECTIVE|DESIGNER PERSPECTIVE|
 |----------------|--------------------|
