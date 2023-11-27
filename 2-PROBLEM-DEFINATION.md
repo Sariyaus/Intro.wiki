@@ -1,4 +1,4 @@
-# NEED STATEMENT:-AUTOMATIC SOLAR CLEANING PANEL MACHINE
+# NEED STATEMENT:-A belgaum base company have installed solar panel for their electricity needs they want to develop one automatic solar panel cleaning machine.
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTIONS|CONSTRAINTS|
 |-----|---------|-------|---------|---------|-----------|
 |1.|What is your budget?|₹3000|||Yes|
