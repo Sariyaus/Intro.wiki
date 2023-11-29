@@ -1,7 +1,7 @@
 # HELLO EVERYONE
 ### Team number:A8
 ### Mentor name:Prof.ABHINAY GUPTA
-### Need statement:
+### Need statement:A belgaum base company have installed solar panel for their electricity needs they want to develop one automatic solar panel cleaning machine.
 ### Team details:
 |Sl.No|NAME|BRANCH|PLACE|SRN|PHOTO|
 |-----|----|------|-----|-----|-----|
