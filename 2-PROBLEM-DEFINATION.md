@@ -45,4 +45,4 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |3.|It should give indications before and after cleaning|
 |4.|It should not use any chemical for cleaning|
 # DEFINATION 1.3
-The maximum weight of the machine should be 6kg.And maximum budget should be RS 3000.The size of the machine is 2 cubic feet.It should give indications after cleaning.It should use 
+The maximum weight of the machine should be 6kg.And maximum budget should be RS 3000.The size of the machine is 2 cubic feet.It should give indications after cleaning.
