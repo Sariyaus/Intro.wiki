@@ -15,9 +15,6 @@
 To design automatic solar panel cleaning machine.
 The machine should be portable.
 It should have indications.
-The size of the machine should be 2 cubic feet.
-The machine should clean the panel using wipers only.
-It should not use any chemical.The should under RS 3000.
 # BASIC SURVEY AND REQUIREMENTS
 |SL.NO|OBSERVATIONS FROM SURVEY|REQUIREMENTS|
 |-----|------------------------|------------|
@@ -33,13 +30,13 @@ It should not use any chemical.The should under RS 3000.
 |2.|user friendly|
 |3.|Should use wiper for cleaning|
 ### DEFINITION 1.2
-To design automatic solar panel cleaning machine which should be user friendly.And which should use dry cleaning to clean the panel.
+To design automatic solar panel cleaning machine which should be user friendly.And which should use dry cleaning to clean the panel.The size of the machine should be 2 cubic feet.The machine should clean the panel using wipers only.
 # IDENTIFYING CONSTRAINTS
-|SL.NO|CONSTRAINTS|
-|-----|-----------|
-|1.|Minimum weight|
-|2.|maximum budget|
-|3.|Size of the machine|
+|SL.NO|CONSTRAINTS|VALUES|
+|-----|-----------|------|
+|1.|Minimum weight|6KG|
+|2.|maximum budget|RS 3000|
+|3.|Size of the machine|2 cubic feet|
 # IDENTIFYING FUNCTIONS
 |SL.NO|FUNCTIONS|
 |-----|---------|
@@ -47,3 +44,5 @@ To design automatic solar panel cleaning machine which should be user friendly.A
 |2.|Should be portable |
 |3.|It should give indications before and after cleaning|
 |4.|It should not use any chemical for cleaning|
+# DEFINATION 1.3
+The maximum weight of the machine should be 6kg.And maximum budget should be RS 3000.The size of the machine is 2 cubic feet.It should give indications after cleaning.It should use 
