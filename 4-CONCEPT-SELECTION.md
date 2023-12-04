@@ -1,3 +1,11 @@
+# CONCEPT secletion
+## Concept 1:
+### NAME:SARIYA USTAD
+### DIV:A
+### ROLL NO:111
+### SRN:02FE23BCH013
+<img src="https://github.com/Sariyaus/Intro/assets/146185703/0ac3bc38-6689-457f-ad7a-0f912337eed0" height="400" width="300">
+
 # PRIORITIZED OBJECTIVES
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
